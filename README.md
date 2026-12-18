@@ -1,16 +1,31 @@
-## Hi there 👋
+# Yo, I'm VioletAurora41 🎧
 
-<!--
-**VioletAurora41/VioletAurora41** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ship small, ship often. AI engineer.
 
-Here are some ideas to get you started:
+> Just building things. Python & SQL 🎸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `JavaScript & React` · `PHP` · `JavaScript & Node.js` · `Elixir` · `Go & PostgreSQL`
+
+### These days
+
+- 🔨 Building an open-source library
+- 📚 Learning JavaScript and Julia
+
+### When I'm not coding
+
+- Into dogs
+- Usually outside when the weather cooperates
+
+### On my radar
+
+- developer tooling
+- CSS
+
+### Who am I
+
+- 📍 Based in Bratislava, Slovakia
+- 🔭 Currently building a small CLI tool
+- 🌱 Learning Hindi and Turkish
+- 💬 Ask me about Linux
+
+_That's all for now — have a great day._
